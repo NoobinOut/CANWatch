@@ -9,7 +9,7 @@
 	(paper "A5")
 	(title_block
 		(date "2026-12-06")
-		(rev "3.2")
+		(rev "3.3")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -3413,7 +3413,7 @@
 	(footprint "Connector_USB:USB_Micro-B_Amphenol_10104110_Horizontal"
 		(layer "F.Cu")
 		(uuid "5fbe5785-83e1-4ff2-bb08-12329309ebb5")
-		(at 98.95 32.7 180)
+		(at 98.95 32 180)
 		(descr "USB Micro-B, horizontal, https://cdn.amphenol-icc.com/media/wysiwyg/files/drawing/10104110.pdf")
 		(tags "USB Micro B horizontal")
 		(property "Reference" "J5"
@@ -19870,6 +19870,14 @@
 		(uuid "1cf5c7b5-66c3-4241-a8df-c9ed73886cc4")
 	)
 	(segment
+		(start 97.65 30.85)
+		(end 97.8 30.7)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "23e7325f-eac4-4b24-a6fa-772505684147")
+	)
+	(segment
 		(start 98.75 63)
 		(end 98.25 63.5)
 		(width 0.2)
@@ -20350,14 +20358,6 @@
 		(uuid "df41df6d-5c02-4268-8d70-bb4caf7e1bba")
 	)
 	(segment
-		(start 97.65 34.25)
-		(end 97.65 31.55)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "df68f12c-318d-4cae-8c42-a07b4ecfad6f")
-	)
-	(segment
 		(start 99 85)
 		(end 98.5 85.5)
 		(width 0.2)
@@ -20396,6 +20396,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "ecaad4db-f669-4a01-8b92-1891dfbc6de1")
+	)
+	(segment
+		(start 97.65 33.55)
+		(end 97.65 30.85)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "edbd2299-e6f2-4464-9c5e-590e9d1e26aa")
 	)
 	(segment
 		(start 116.75 76.935)
