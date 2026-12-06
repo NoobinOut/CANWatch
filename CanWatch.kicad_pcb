@@ -9,7 +9,7 @@
 	(paper "A5")
 	(title_block
 		(date "2026-12-06")
-		(rev "3.1")
+		(rev "3.2")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -19762,6 +19762,39 @@
 		)
 	)
 	(gr_rect
+		(start 66 30)
+		(end 77 42)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "ac97e83e-8cd0-4801-93db-6eac5f79f30b")
+	)
+	(gr_rect
+		(start 67 31.19)
+		(end 76.5 36)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "74e259d7-f8b7-433a-acc8-b482eeba69f4")
+	)
+	(gr_rect
+		(start 67 36)
+		(end 76.5 41)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "315a4ea6-01c1-4f7a-9633-f1737187e1ef")
+	)
+	(gr_rect
 		(start 65.25 29.25)
 		(end 135.25 99.25)
 		(stroke
@@ -19771,6 +19804,30 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "a6e08cbb-7eb6-41ad-97b8-401761b94e47")
+	)
+	(gr_text "CAN High or\nGND"
+		(at 67 35 0)
+		(layer "F.SilkS")
+		(uuid "515cf864-98ae-4fdb-85d8-2916887a3108")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "CAN Low or\n5V"
+		(at 67 39.5 0)
+		(layer "F.SilkS")
+		(uuid "afeb44f7-ce64-4518-bd84-ebb30cbd46ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
 	)
 	(segment
 		(start 97.65 31.55)
