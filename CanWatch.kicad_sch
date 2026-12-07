@@ -4458,12 +4458,6 @@
 		(uuid "43109943-fc52-429a-b252-13da1c20aa13")
 	)
 	(junction
-		(at 60.96 248.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4e3d6938-8ba9-4bf6-a751-ab0d261b5f2d")
-	)
-	(junction
 		(at 240.03 257.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4476,16 +4470,16 @@
 		(uuid "58c7b4b6-6859-4bb2-a386-b9264a77893d")
 	)
 	(junction
+		(at 151.13 196.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a26c9cd-12e5-4eaa-be30-3b7c758af7ae")
+	)
+	(junction
 		(at 203.2 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ce0e80d-3c59-4375-a528-4b76a5d55199")
-	)
-	(junction
-		(at 60.96 196.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6771ef71-7a09-4814-91d8-229743cda925")
 	)
 	(junction
 		(at 359.41 20.32)
@@ -4524,6 +4518,12 @@
 		(uuid "789a6f66-3420-426a-bc98-27530a5e2e7e")
 	)
 	(junction
+		(at 151.13 248.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7a0cb0d0-2459-4da3-8285-8c25a27251d4")
+	)
+	(junction
 		(at 92.71 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4534,6 +4534,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "865e1763-0123-4ee2-b602-1bfed7952842")
+	)
+	(junction
+		(at 151.13 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87ad2745-b5bd-4377-8b14-0cf2b5ddbb05")
 	)
 	(junction
 		(at 203.2 29.21)
@@ -4614,12 +4620,6 @@
 		(uuid "c9e98225-526f-40ef-9ea1-bdb79882a456")
 	)
 	(junction
-		(at 59.69 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d4c91a14-eb52-4db6-9ccb-e470a6c18408")
-	)
-	(junction
 		(at 125.73 248.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4663,7 +4663,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 144.78) (xy 59.69 144.78)
+			(xy 50.8 144.78) (xy 85.09 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4753,6 +4753,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 196.85) (xy 151.13 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16b5ceef-f116-4c01-90b7-cd3a858b3f13")
+	)
+	(wire
+		(pts
 			(xy 143.51 46.99) (xy 147.32 46.99)
 		)
 		(stroke
@@ -4763,6 +4773,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 144.78) (xy 167.64 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ab8ad20-9edd-414d-a60a-91c77a646ddc")
+	)
+	(wire
+		(pts
 			(xy 104.14 196.85) (xy 124.46 196.85)
 		)
 		(stroke
@@ -4770,16 +4790,6 @@
 			(type default)
 		)
 		(uuid "1b1c718d-c71e-48e0-bebc-91577bef9da5")
-	)
-	(wire
-		(pts
-			(xy 60.96 196.85) (xy 86.36 196.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d80bf97-61eb-4dee-a3f9-35180a60dea9")
 	)
 	(wire
 		(pts
@@ -4803,7 +4813,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 196.85) (xy 168.91 196.85)
+			(xy 151.13 196.85) (xy 168.91 196.85)
 		)
 		(stroke
 			(width 0)
@@ -5493,6 +5503,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 248.92) (xy 168.91 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5757579-cb61-464c-b619-fa2fbf69ecc3")
+	)
+	(wire
+		(pts
 			(xy 208.28 149.86) (xy 220.98 149.86)
 		)
 		(stroke
@@ -5523,7 +5543,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 248.92) (xy 60.96 248.92)
+			(xy 52.07 248.92) (xy 86.36 248.92)
 		)
 		(stroke
 			(width 0)
@@ -5613,7 +5633,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 144.78) (xy 167.64 144.78)
+			(xy 124.46 144.78) (xy 151.13 144.78)
 		)
 		(stroke
 			(width 0)
@@ -5623,7 +5643,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 248.92) (xy 168.91 248.92)
+			(xy 125.73 248.92) (xy 151.13 248.92)
 		)
 		(stroke
 			(width 0)
@@ -5713,26 +5733,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 248.92) (xy 86.36 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e2cf4b55-31c9-4b6f-9cf6-de5b0099d36a")
-	)
-	(wire
-		(pts
-			(xy 59.69 144.78) (xy 85.09 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e931e247-8814-494a-9a0a-2c1a27ce6620")
-	)
-	(wire
-		(pts
 			(xy 146.05 83.82) (xy 149.86 83.82)
 		)
 		(stroke
@@ -5743,7 +5743,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 196.85) (xy 60.96 196.85)
+			(xy 52.07 196.85) (xy 86.36 196.85)
 		)
 		(stroke
 			(width 0)
@@ -6292,7 +6292,7 @@
 		(uuid "7f2f02ce-20fd-44d0-8c72-ea822b0c09ab")
 	)
 	(label "Cut2"
-		(at 53.34 214.63 180)
+		(at 143.51 214.63 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6432,7 +6432,7 @@
 		(uuid "a7153ab4-48aa-4246-8926-ef66e487e5c3")
 	)
 	(label "Cut1"
-		(at 53.34 266.7 180)
+		(at 143.51 266.7 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6782,7 +6782,7 @@
 		(uuid "fe434396-18d6-4597-ad4b-31e7102bb345")
 	)
 	(label "Cut3"
-		(at 52.07 162.56 180)
+		(at 143.51 162.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7072,7 +7072,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 57.15 170.18 0)
+		(at 148.59 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7083,7 +7083,7 @@
 		(fields_autoplaced yes)
 		(uuid "05643538-4d2f-4e71-af0f-771c9536219f")
 		(property "Reference" "#PWR068"
-			(at 57.15 176.53 0)
+			(at 148.59 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7094,7 +7094,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 57.15 175.26 0)
+			(at 148.59 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7104,7 +7104,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 57.15 170.18 0)
+			(at 148.59 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7115,7 +7115,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 57.15 170.18 0)
+			(at 148.59 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7126,7 +7126,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 57.15 170.18 0)
+			(at 148.59 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7922,7 +7922,7 @@
 	)
 	(symbol
 		(lib_id "Analog_Switch:TS3A24159DRC")
-		(at 60.96 266.7 270)
+		(at 151.13 266.7 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7932,7 +7932,7 @@
 		(dnp no)
 		(uuid "0e27f961-ac8c-4b93-86cb-e4548ccb0796")
 		(property "Reference" "U16"
-			(at 69.85 260.858 0)
+			(at 160.02 260.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7943,7 +7943,7 @@
 			)
 		)
 		(property "Value" "TS3A24159DRC"
-			(at 67.31 260.858 0)
+			(at 157.48 260.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7954,7 +7954,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:Texas_S-PVSON-N10"
-			(at 49.53 270.51 0)
+			(at 139.7 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7966,7 +7966,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ts3a24159.pdf"
-			(at 47.625 270.51 0)
+			(at 137.795 270.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7978,7 +7978,7 @@
 			)
 		)
 		(property "Description" "Dual SPDT 0.3Ω Bidirectional Analog Switch, VSON-10"
-			(at 60.96 266.7 0)
+			(at 151.13 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8650,7 +8650,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 60.96 254 90)
+		(at 151.13 254 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8660,7 +8660,7 @@
 		(dnp no)
 		(uuid "1ad71d8a-1453-4629-96f8-4ae97170fedf")
 		(property "Reference" "JP1"
-			(at 58.166 251.714 0)
+			(at 148.336 251.714 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8671,7 +8671,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 53.848 244.856 90)
+			(at 142.24 245.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8682,7 +8682,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 60.96 254 0)
+			(at 151.13 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8693,7 +8693,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 254 0)
+			(at 158.75 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8704,7 +8704,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 66.04 254 0)
+			(at 156.21 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11514,7 +11514,7 @@
 	)
 	(symbol
 		(lib_id "Analog_Switch:TS3A24159DRC")
-		(at 60.96 214.63 270)
+		(at 151.13 214.63 270)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11524,7 +11524,7 @@
 		(dnp no)
 		(uuid "56dc2506-d824-4dc5-aa2b-efd9f85eef56")
 		(property "Reference" "U15"
-			(at 70.612 209.296 0)
+			(at 160.782 209.296 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11535,7 +11535,7 @@
 			)
 		)
 		(property "Value" "TS3A24159DRC"
-			(at 68.072 209.296 0)
+			(at 158.242 209.296 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11546,7 +11546,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:Texas_S-PVSON-N10"
-			(at 49.53 218.44 0)
+			(at 139.7 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11558,7 +11558,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ts3a24159.pdf"
-			(at 47.625 218.44 0)
+			(at 137.795 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11570,7 +11570,7 @@
 			)
 		)
 		(property "Description" "Dual SPDT 0.3Ω Bidirectional Analog Switch, VSON-10"
-			(at 60.96 214.63 0)
+			(at 151.13 214.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13472,7 +13472,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 60.96 201.93 90)
+		(at 151.13 201.93 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13482,7 +13482,7 @@
 		(dnp no)
 		(uuid "6f46bbf7-a52c-4101-89da-092f7f73769a")
 		(property "Reference" "JP2"
-			(at 58.42 200.406 0)
+			(at 148.59 200.406 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13493,7 +13493,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 54.102 192.532 90)
+			(at 141.732 192.786 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13504,7 +13504,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 60.96 201.93 0)
+			(at 151.13 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13515,7 +13515,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 201.93 0)
+			(at 158.75 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13526,7 +13526,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 66.04 201.93 0)
+			(at 156.21 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18769,7 +18769,7 @@
 	)
 	(symbol
 		(lib_id "Analog_Switch:TS3A24159DRC")
-		(at 59.69 162.56 270)
+		(at 151.13 162.56 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18779,7 +18779,7 @@
 		(dnp no)
 		(uuid "c94f5251-287d-4a63-a938-28e5bf7e0d73")
 		(property "Reference" "U15"
-			(at 68.834 156.21 0)
+			(at 160.274 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18790,7 +18790,7 @@
 			)
 		)
 		(property "Value" "TS3A24159DRC"
-			(at 66.294 156.21 0)
+			(at 157.734 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18801,7 +18801,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:Texas_S-PVSON-N10"
-			(at 48.26 166.37 0)
+			(at 139.7 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18813,7 +18813,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ts3a24159.pdf"
-			(at 46.355 166.37 0)
+			(at 137.795 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18825,7 +18825,7 @@
 			)
 		)
 		(property "Description" "Dual SPDT 0.3Ω Bidirectional Analog Switch, VSON-10"
-			(at 59.69 162.56 0)
+			(at 151.13 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20236,7 +20236,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 58.42 222.25 0)
+		(at 148.59 222.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20247,7 +20247,7 @@
 		(fields_autoplaced yes)
 		(uuid "e6daa915-7b95-4326-ba52-bb455f5a9c9f")
 		(property "Reference" "#PWR067"
-			(at 58.42 228.6 0)
+			(at 148.59 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20258,7 +20258,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 58.42 227.33 0)
+			(at 148.59 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20268,7 +20268,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 222.25 0)
+			(at 148.59 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20279,7 +20279,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 222.25 0)
+			(at 148.59 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20290,7 +20290,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 222.25 0)
+			(at 148.59 222.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21224,7 +21224,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 58.42 274.32 0)
+		(at 148.59 274.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21235,7 +21235,7 @@
 		(fields_autoplaced yes)
 		(uuid "f1ecb66a-06f6-4e63-b6c8-0c7d50ba82e0")
 		(property "Reference" "#PWR072"
-			(at 58.42 280.67 0)
+			(at 148.59 280.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21246,7 +21246,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 58.42 279.4 0)
+			(at 148.59 279.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21256,7 +21256,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 274.32 0)
+			(at 148.59 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21267,7 +21267,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 274.32 0)
+			(at 148.59 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21278,7 +21278,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 58.42 274.32 0)
+			(at 148.59 274.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21919,7 +21919,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 59.69 149.86 90)
+		(at 151.13 149.86 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21929,7 +21929,7 @@
 		(dnp no)
 		(uuid "ff11aea2-b96a-4444-8b29-53606aed4bf8")
 		(property "Reference" "JP3"
-			(at 57.15 148.082 0)
+			(at 148.59 148.082 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21940,7 +21940,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 52.324 140.97 90)
+			(at 140.716 140.716 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21951,7 +21951,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
-			(at 59.69 149.86 0)
+			(at 151.13 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21962,7 +21962,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 149.86 0)
+			(at 158.75 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21973,7 +21973,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 64.77 149.86 0)
+			(at 156.21 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
