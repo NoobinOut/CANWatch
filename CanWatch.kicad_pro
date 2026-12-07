@@ -70,7 +70,12 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "footprint_symbol_mismatch|78750000|42250000|75980525-75ac-43bb-b59b-c862b9c6db69|00000000-0000-0000-0000-000000000000",
+          "Shortened silkscreen label for readability"
+        ]
+      ],
       "meta": {
         "version": 2
       },
