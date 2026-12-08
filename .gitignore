@@ -1,2 +1,4 @@
 
 /CanWatch-backups
+.history/
+*.lck
